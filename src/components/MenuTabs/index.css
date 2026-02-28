@@ -1,0 +1,39 @@
+.tabContainer {
+  display: flex;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  border-bottom: 1px solid #f1f1f1;
+  overflow-x: auto;
+}
+
+.tabItem {
+  font-weight: 600;
+}
+
+.dishCategoryBtn {
+  font-size: 14px;
+  padding: 0 25px;
+  height: 50px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  font-weight: 600;
+  color: #424141;
+  background-color: none;
+}
+
+.dishCategoryBtn:hover {
+  color: rgb(227, 102, 0);
+}
+
+.activeDishCategoryBtn {
+  font-size: 14px;
+  color: rgb(227, 102, 0);
+  border: none;
+  border-bottom: 2px solid rgb(227, 102, 0);
+  background-color: transparent;
+  height: 50px;
+  font-weight: 600;
+  padding: 0 25px;
+}

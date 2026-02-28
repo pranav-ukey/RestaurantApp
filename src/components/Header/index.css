@@ -1,0 +1,52 @@
+.headerContainer {
+  height: 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.headerLogoName {
+  font-weight: bold;
+  padding-left: 20px;
+  font-size: 22px;
+}
+
+.cartIconAndMyOrdersContainer {
+  padding-right: 20px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.myOrders {
+  color: grey;
+  font-weight: 600;
+  padding-right: 10px;
+  font-size: 14px;
+}
+
+.cartIcon {
+  color: grey;
+  font-size: 22px;
+}
+
+.cartCountContainer {
+  position: absolute;
+  top: -5px;
+  right: 5px;
+  background-color: rgb(227, 102, 0);
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cartCount {
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+}

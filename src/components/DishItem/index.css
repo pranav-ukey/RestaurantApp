@@ -1,0 +1,153 @@
+.FoodItemContainer {
+  font-family: 'Roboto';
+  border: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  background-color: #ffffff;
+}
+
+.dishTypeAndDetailsContainer {
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Veg / NonVeg Icons */
+
+.veg-box {
+  width: 18px;
+  height: 18px;
+  border: 2px solid green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.veg-dot {
+  width: 8px;
+  height: 8px;
+  background-color: green;
+  border-radius: 50%;
+}
+
+.nonveg-box {
+  width: 18px;
+  height: 18px;
+  border: 2px solid #8b0000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 10px;
+}
+
+.nonveg-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #8b0000;
+  border-radius: 50%;
+}
+
+/* Dish Details */
+
+.dishName {
+  font-size: 18px;
+  margin: 0;
+}
+
+.dishPrice {
+  font-size: 15px;
+  color: #353232;
+  font-weight: 600;
+  margin: 5px 0;
+}
+
+.dishDescription {
+  font-size: 14px;
+  color: #9c9c9c;
+  margin: 5px 0;
+  max-width: 600px;
+}
+
+.customization {
+  font-size: 14px;
+  color: #5f09ff;
+  margin-top: 5px;
+}
+
+.notAvailable {
+  color: rgb(255, 115, 0);
+  margin-top: 10px;
+}
+
+/* Buttons */
+
+.buttonAndCountContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(2, 141, 2);
+  height: 34px;
+  width: 100px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+
+.minusPlusBtn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: 18px;
+  width: 30px;
+}
+
+.itemCount {
+  color: white;
+  font-weight: bold;
+}
+
+/* Right Section */
+
+.dishCaloriesAndImageContainer {
+  display: flex;
+  align-items: center;
+}
+
+.dishCalories {
+  margin-right: 20px;
+  font-size: 16px;
+  color: rgba(255, 145, 0, 0.85);
+  font-weight: bold;
+}
+
+.dishImage {
+  height: 120px;
+  width: 120px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Responsive */
+
+@media screen and (max-width: 768px) {
+  .FoodItemContainer {
+    flex-direction: column;
+  }
+
+  .dishCaloriesAndImageContainer {
+    margin-top: 15px;
+    justify-content: space-between;
+  }
+
+  .dishDescription {
+    max-width: 100%;
+  }
+
+  .dishImage {
+    width: 100px;
+    height: 100px;
+  }
+}
